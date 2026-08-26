@@ -1,0 +1,1 @@
+This script runs cmd.exe /c whoami to check privileges
