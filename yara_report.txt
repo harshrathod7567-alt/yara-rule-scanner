@@ -1,0 +1,10 @@
+=== YARA Scan Report ===
+
+⚠️ suspicious1.txt — MATCH FOUND
+    Rule: Suspicious_Strings
+    Matched patterns: $s2
+clean1.txt — clean
+⚠️ suspicious2.txt — MATCH FOUND
+    Rule: Suspicious_Strings
+    Matched patterns: $s1
+clean2.txt — clean
